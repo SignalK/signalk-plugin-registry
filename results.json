@@ -987,10 +987,10 @@
         "test_status": "passing"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:49:24.646Z",
-        "triggered_by": "plugin_version_change",
+        "tested": "2026-11-30T10:50:29.990Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -1006,7 +1006,7 @@
         ],
         "has_schema": true,
         "has_own_tests": true,
-        "own_tests_pass": false,
+        "own_tests_pass": true,
         "tests_runnable": true,
         "source_test_ref": {
           "kind": "git-head",
@@ -1026,18 +1026,18 @@
         "audit_critical": 0,
         "audit_high": 0,
         "audit_moderate": 0,
-        "composite": 70,
+        "composite": 100,
         "badges": [
           "compatible",
           "loads",
           "activates",
           "has-providers",
-          "tests-failing",
+          "tested",
           "npm-audit-ok",
           "has-changelog",
           "has-screenshots"
         ],
-        "test_status": "failing"
+        "test_status": "passing"
       }
     }
   },
@@ -7513,16 +7513,16 @@
         "test_status": "passing"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:53:45.005Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:50:27.519Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
-        "activation_error": "Cannot find module '../build/Release/bluetooth_hci_socket.node'\nRequire stack:\n- /tmp/sk-registry-JAN6Y9/node_modules/@abandonware/bluetooth-hci-socket/lib/native.js\n- /tmp/sk-registry-JAN6Y9/node_modules/@abandonware/bluetooth-hci-socket/index.js\n- /tmp/sk-registry-JAN6Y9/node_modules/@abandonware/noble/lib/hci-socket/hci.js\n- /tmp/sk-registry-JAN6Y9/node_modules/@abandonware/noble/lib/hci-socket/bindings.js\n- /tmp/sk-registry-JAN6Y9/node_modules/@abandonware/noble/lib/resolve-bindings.js\n- /tmp/sk-registry-JAN6Y9/node_modules/@abandonware/noble/with-custom-binding.js\n- /tmp/sk-registry-JAN6Y9/node_modules/@abandonware/noble/index.js\n- /tmp/sk-registry-JAN6Y9/node_modules/signalk-bluetooth-scanner/plugin/index.js\n- /home/runner/work/signalk-plugin-registry/signalk-plugin-registry/dist/test-harness/detect-providers.js\n- /home/runner/work/signalk-plugin-registry/signalk-plugin-registry/dist/test-harness/detect-sandboxed.js",
+        "activation_error": "Cannot find module '../build/Release/bluetooth_hci_socket.node'\nRequire stack:\n- /tmp/sk-registry-lEmqhB/node_modules/@abandonware/bluetooth-hci-socket/lib/native.js\n- /tmp/sk-registry-lEmqhB/node_modules/@abandonware/bluetooth-hci-socket/index.js\n- /tmp/sk-registry-lEmqhB/node_modules/@abandonware/noble/lib/hci-socket/hci.js\n- /tmp/sk-registry-lEmqhB/node_modules/@abandonware/noble/lib/hci-socket/bindings.js\n- /tmp/sk-registry-lEmqhB/node_modules/@abandonware/noble/lib/resolve-bindings.js\n- /tmp/sk-registry-lEmqhB/node_modules/@abandonware/noble/with-custom-binding.js\n- /tmp/sk-registry-lEmqhB/node_modules/@abandonware/noble/index.js\n- /tmp/sk-registry-lEmqhB/node_modules/signalk-bluetooth-scanner/plugin/index.js\n- /home/runner/work/signalk-plugin-registry/signalk-plugin-registry/dist/test-harness/detect-providers.js\n- /home/runner/work/signalk-plugin-registry/signalk-plugin-registry/dist/test-harness/detect-sandboxed.js",
         "activates": false,
         "activates_without_config": false,
-        "activation_without_config_error": "Cannot find module '../build/Release/bluetooth_hci_socket.node'\nRequire stack:\n- /tmp/sk-registry-JAN6Y9/node_modules/@abandonware/bluetooth-hci-socket/lib/native.js\n- /tmp/sk-registry-JAN6Y9/node_modules/@abandonware/bluetooth-hci-socket/index.js\n- /tmp/sk-registry-JAN6Y9/node_modules/@abandonware/noble/lib/hci-socket/hci.js\n- /tmp/sk-registry-JAN6Y9/node_modules/@abandonware/noble/lib/hci-socket/bindings.js\n- /tmp/sk-registry-JAN6Y9/node_modules/@abandonware/noble/lib/resolve-bindings.js\n- /tmp/sk-registry-JAN6Y9/node_modules/@abandonware/noble/with-custom-binding.js\n- /tmp/sk-registry-JAN6Y9/node_modules/@abandonware/noble/index.js\n- /tmp/sk-registry-JAN6Y9/node_modules/signalk-bluetooth-scanner/plugin/index.js\n- /home/runner/work/signalk-plugin-registry/signalk-plugin-registry/dist/test-harness/detect-providers.js\n- /home/runner/work/signalk-plugin-registry/signalk-plugin-registry/dist/test-harness/detect-sandboxed.js",
+        "activation_without_config_error": "Cannot find module '../build/Release/bluetooth_hci_socket.node'\nRequire stack:\n- /tmp/sk-registry-lEmqhB/node_modules/@abandonware/bluetooth-hci-socket/lib/native.js\n- /tmp/sk-registry-lEmqhB/node_modules/@abandonware/bluetooth-hci-socket/index.js\n- /tmp/sk-registry-lEmqhB/node_modules/@abandonware/noble/lib/hci-socket/hci.js\n- /tmp/sk-registry-lEmqhB/node_modules/@abandonware/noble/lib/hci-socket/bindings.js\n- /tmp/sk-registry-lEmqhB/node_modules/@abandonware/noble/lib/resolve-bindings.js\n- /tmp/sk-registry-lEmqhB/node_modules/@abandonware/noble/with-custom-binding.js\n- /tmp/sk-registry-lEmqhB/node_modules/@abandonware/noble/index.js\n- /tmp/sk-registry-lEmqhB/node_modules/signalk-bluetooth-scanner/plugin/index.js\n- /home/runner/work/signalk-plugin-registry/signalk-plugin-registry/dist/test-harness/detect-providers.js\n- /home/runner/work/signalk-plugin-registry/signalk-plugin-registry/dist/test-harness/detect-sandboxed.js",
         "detected_providers": [],
         "unstubbed_accesses": [],
         "has_schema": true,
@@ -8510,6 +8510,102 @@
         "source_test_ref": {
           "kind": "git-head",
           "commit": "9c7d278715ef21431747b290f23fd1337d02122a"
+        },
+        "has_install_scripts": false,
+        "has_changelog": true,
+        "has_screenshots": false,
+        "held_back_core_deps": [],
+        "legacy_deps": [],
+        "bundled_plugins": [],
+        "plotter_extension": {
+          "registered": false,
+          "keyword": false,
+          "problems": []
+        },
+        "audit_critical": 0,
+        "audit_high": 0,
+        "audit_moderate": 0,
+        "composite": 70,
+        "badges": [
+          "compatible",
+          "loads",
+          "activates",
+          "npm-audit-ok",
+          "has-changelog"
+        ],
+        "test_status": "none"
+      }
+    },
+    "1.5.1": {
+      "server@stable": {
+        "tested": "2026-11-30T10:42:53.712Z",
+        "triggered_by": "plugin_version_change",
+        "node_version": "24",
+        "server_version": "2.38.0",
+        "installs": true,
+        "loads": true,
+        "activates": true,
+        "activates_without_config": true,
+        "detected_providers": [],
+        "unstubbed_accesses": [
+          "get",
+          "post",
+          "put"
+        ],
+        "has_schema": true,
+        "has_own_tests": false,
+        "own_tests_pass": false,
+        "tests_runnable": false,
+        "source_test_ref": {
+          "kind": "git-head",
+          "commit": "927d6fc044a229a68b9c17b20d2700f0688e7cce"
+        },
+        "has_install_scripts": false,
+        "has_changelog": true,
+        "has_screenshots": false,
+        "held_back_core_deps": [],
+        "legacy_deps": [],
+        "bundled_plugins": [],
+        "plotter_extension": {
+          "registered": false,
+          "keyword": false,
+          "problems": []
+        },
+        "audit_critical": 0,
+        "audit_high": 0,
+        "audit_moderate": 0,
+        "composite": 70,
+        "badges": [
+          "compatible",
+          "loads",
+          "activates",
+          "npm-audit-ok",
+          "has-changelog"
+        ],
+        "test_status": "none"
+      },
+      "server@stable-node26": {
+        "tested": "2026-11-30T10:42:49.744Z",
+        "triggered_by": "plugin_version_change",
+        "node_version": "26",
+        "server_version": "2.38.0",
+        "installs": true,
+        "loads": true,
+        "activates": true,
+        "activates_without_config": true,
+        "detected_providers": [],
+        "unstubbed_accesses": [
+          "get",
+          "post",
+          "put"
+        ],
+        "has_schema": true,
+        "has_own_tests": false,
+        "own_tests_pass": false,
+        "tests_runnable": false,
+        "source_test_ref": {
+          "kind": "git-head",
+          "commit": "927d6fc044a229a68b9c17b20d2700f0688e7cce"
         },
         "has_install_scripts": false,
         "has_changelog": true,
@@ -13266,10 +13362,10 @@
     },
     "2.17.0": {
       "server@stable-node26": {
-        "tested": "2026-11-24T11:45:15.412Z",
-        "triggered_by": "plugin_version_change",
+        "tested": "2026-11-30T10:42:55.445Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -13768,10 +13864,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:56:08.583Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:52:02.870Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -14348,10 +14444,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:49:16.893Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:45:22.230Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -16879,10 +16975,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:53:55.775Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:50:19.780Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activation_error": "server.on is not a function",
@@ -17195,10 +17291,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:50:23.422Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:46:10.651Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -17281,10 +17377,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:49:37.462Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:45:36.643Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -17366,10 +17462,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:48:36.224Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:45:04.919Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activation_error": "app.server.on is not a function",
@@ -17583,10 +17679,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:56:53.588Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:52:51.578Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activation_error": "Cannot read properties of undefined (reading 'forEach')",
@@ -17671,10 +17767,10 @@
         "test_status": "passing"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:48:18.989Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:44:43.051Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -18297,10 +18393,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:52:10.651Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:48:13.673Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -18379,10 +18475,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:47:34.763Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:43:47.134Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -18891,13 +18987,13 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:50:10.868Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:45:47.393Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": false,
-        "load_error": "sandboxed detection failed: Command failed: firejail --quiet --noprofile --net=none --read-only=/home --read-only=/etc --read-only=/var -- timeout --kill-after=10s 30s node /home/runner/work/signalk-plugin-registry/signalk-plugin-registry/dist/test-harness/detect-sandboxed.js /tmp/sk-registry-xSzNBQ/node_modules/signalk-mosqui",
+        "load_error": "sandboxed detection failed: Command failed: firejail --quiet --noprofile --net=none --read-only=/home --read-only=/etc --read-only=/var -- timeout --kill-after=10s 30s node /home/runner/work/signalk-plugin-registry/signalk-plugin-registry/dist/test-harness/detect-sandboxed.js /tmp/sk-registry-fp7Wok/node_modules/signalk-mosqui",
         "activates": false,
         "activates_without_config": false,
         "detected_providers": [],
@@ -21022,10 +21118,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-25T10:37:45.607Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:54:08.576Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": false,
         "load_error": "EACCES: permission denied, open '/boot/config.txt'",
@@ -24483,10 +24579,10 @@
         "test_status": "passing"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:50:53.199Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:47:08.133Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -24598,10 +24694,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:51:30.616Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:47:55.323Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -25113,10 +25209,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:55:16.410Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:51:46.699Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activation_error": "Cannot read properties of undefined (reading 'length')",
@@ -25509,10 +25605,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:57:47.810Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:53:45.173Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activation_error": "app.signalk.on is not a function",
@@ -26924,10 +27020,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:50:12.685Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:46:08.947Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -27004,10 +27100,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:56:12.079Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:52:15.091Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -27250,10 +27346,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:52:38.591Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:49:03.094Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": false,
         "load_error": "ENOENT: no such file or directory, open './node_modules/signalk-activecaptain-resources/plugin/partials//header.hbsp'",
@@ -28121,10 +28217,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:47:32.994Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:43:36.023Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -28336,10 +28432,10 @@
         "test_status": "passing"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:49:39.902Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:46:25.922Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -28450,13 +28546,13 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:54:16.667Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:50:50.625Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": false,
-        "load_error": "Cannot find module '@signalk/signalk-schema'\nRequire stack:\n- /tmp/sk-registry-34FHLD/node_modules/@signalk/n2k-signalk/dist/aisShipTypeMapping.js\n- /tmp/sk-registry-34FHLD/node_modules/@signalk/n2k-signalk/dist/pgns/129040.js\n- /tmp/sk-registry-34FHLD/node_modules/@signalk/n2k-signalk/dist/pgns/index.js\n- /tmp/sk-registry-34FHLD/node_modules/@signalk/n2k-signalk/dist/n2kMapper.js\n- /tmp/sk-registry-34FHLD/node_modules/signalk-vcan-logplayer/index.js\n- /home/runner/work/signalk-plugin-registry/signalk-plugin-registry/dist/test-harness/detect-providers.js\n- /home/runner/work/signalk-plugin-registry/signalk-plugin-registry/dist/test-harness/detect-sandboxed.js",
+        "load_error": "Cannot find module '@signalk/signalk-schema'\nRequire stack:\n- /tmp/sk-registry-awQf1p/node_modules/@signalk/n2k-signalk/dist/aisShipTypeMapping.js\n- /tmp/sk-registry-awQf1p/node_modules/@signalk/n2k-signalk/dist/pgns/129040.js\n- /tmp/sk-registry-awQf1p/node_modules/@signalk/n2k-signalk/dist/pgns/index.js\n- /tmp/sk-registry-awQf1p/node_modules/@signalk/n2k-signalk/dist/n2kMapper.js\n- /tmp/sk-registry-awQf1p/node_modules/signalk-vcan-logplayer/index.js\n- /home/runner/work/signalk-plugin-registry/signalk-plugin-registry/dist/test-harness/detect-providers.js\n- /home/runner/work/signalk-plugin-registry/signalk-plugin-registry/dist/test-harness/detect-sandboxed.js",
         "activates": false,
         "activates_without_config": false,
         "detected_providers": [],
@@ -28770,10 +28866,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:50:32.843Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:46:39.135Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -28938,10 +29034,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:52:17.779Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:48:49.600Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activation_error": "Cannot read properties of undefined (reading 'forEach')",
@@ -29026,10 +29122,10 @@
         "test_status": "not-runnable"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:57:06.174Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:52:53.254Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -29148,10 +29244,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:47:14.625Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:43:51.908Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -29735,10 +29831,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:54:47.642Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:51:02.665Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -29858,10 +29954,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:55:07.472Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:51:21.947Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -31191,10 +31287,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:51:08.739Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:47:07.943Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -31315,10 +31411,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-25T10:38:04.119Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:55:08.209Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activation_error": "Invalid connect options supplied.",
@@ -31609,10 +31705,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:54:14.061Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:51:01.553Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -32270,10 +32366,10 @@
         "test_status": "passing"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:53:09.055Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:49:09.242Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activation_error": "EROFS: read-only file system, mkdir 'logs/'",
@@ -32354,10 +32450,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:51:17.410Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:47:18.961Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activation_error": "Cannot read properties of undefined (reading 'forEach')",
@@ -32520,10 +32616,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:49:42.259Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:45:53.195Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -33701,10 +33797,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:53:10.728Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:49:20.702Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -34748,10 +34844,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:48:40.051Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:45:02.080Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": false,
         "load_error": "detection failed: Cannot read properties of undefined (reading '_schema')",
@@ -34920,10 +35016,10 @@
         "test_status": "not-runnable"
       },
       "server@stable-node26": {
-        "tested": "2026-11-25T10:38:27.682Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:55:07.816Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -37618,10 +37714,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-25T10:38:01.445Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:54:45.301Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activation_error": "Cannot read properties of undefined (reading 'forEach')",
@@ -38599,10 +38695,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:57:11.651Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:53:06.300Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -40351,10 +40447,10 @@
         "test_status": "passing"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:49:19.220Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:45:29.865Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -41066,10 +41162,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-25T10:36:04.151Z",
-        "triggered_by": "plugin_version_change",
+        "tested": "2026-11-30T10:53:48.100Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -41887,10 +41983,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:56:06.819Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:52:11.239Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -45442,10 +45538,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-25T10:38:09.898Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:54:38.013Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -45966,10 +46062,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:50:36.422Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:46:53.323Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -46369,10 +46465,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:57:14.110Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:53:00.306Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -46934,10 +47030,10 @@
         "test_status": "passing"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:53:53.533Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:49:57.233Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -47755,13 +47851,13 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:51:23.559Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:47:19.377Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": false,
-        "load_error": "Cannot find module 'node-fetch'\nRequire stack:\n- /tmp/sk-registry-HB5AO1/node_modules/signalk-sonoff-ewelink/dist/index.js\n- /tmp/sk-registry-HB5AO1/node_modules/signalk-sonoff-ewelink/index.js\n- /home/runner/work/signalk-plugin-registry/signalk-plugin-registry/dist/test-harness/detect-providers.js\n- /home/runner/work/signalk-plugin-registry/signalk-plugin-registry/dist/test-harness/detect-sandboxed.js",
+        "load_error": "Cannot find module 'node-fetch'\nRequire stack:\n- /tmp/sk-registry-EHENsG/node_modules/signalk-sonoff-ewelink/dist/index.js\n- /tmp/sk-registry-EHENsG/node_modules/signalk-sonoff-ewelink/index.js\n- /home/runner/work/signalk-plugin-registry/signalk-plugin-registry/dist/test-harness/detect-providers.js\n- /home/runner/work/signalk-plugin-registry/signalk-plugin-registry/dist/test-harness/detect-sandboxed.js",
         "activates": false,
         "activates_without_config": false,
         "detected_providers": [],
@@ -47880,13 +47976,13 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-25T10:38:03.753Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:54:27.709Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": false,
-        "load_error": "Could not locate the bindings file. Tried:\n → /tmp/sk-registry-uiXS8s/node_modules/i2c-bus/build/i2c.node\n → /tmp/sk-registry-uiXS8s/node_modules/i2c-bus/build/Debug/i2c.node\n → /tmp/sk-registry-uiXS8s/node_modules/i2c-bus/build/Release/i2c.node\n → /tmp/sk-registry-uiXS8s/node_modules/i2c-bus/out/Debug/i2c.node\n → /tmp/sk-registry-uiXS8s/node_modules/i2c-bus/Debug/i2c.node\n → /tmp/sk-registry-uiXS8s/node_modules/i2c-bus/out/Release/i2c.node\n → /tmp/sk-registry-uiXS8s/node_modules/i2c-bus/Release/i2c.node\n → /tmp/sk-registry-uiXS8s/node_modules/i2c-bus/build/default/i2c.node\n → /tmp/sk-registry-uiXS8s/node_modules/i2c-bus/compiled/26.13.1/linux/x64/i2c.node\n → /tmp/sk-registry-uiXS8s/node_modules/i2c-bus/addon-build/release/install-root/i2c.node\n → /tmp/sk-registry-uiXS8s/node_modules/i2c-bus/addon-build/debug/install-root/i2c.node\n → /tmp/sk-registry-uiXS8s/node_modules/i2c-bus/addon-build/default/install-root/i2c.node\n → /tmp/sk-registry-uiXS8s/node_modules/i2c-bus/lib/binding/node-v147-linux-x64/i2c.node",
+        "load_error": "Could not locate the bindings file. Tried:\n → /tmp/sk-registry-GNvDTe/node_modules/i2c-bus/build/i2c.node\n → /tmp/sk-registry-GNvDTe/node_modules/i2c-bus/build/Debug/i2c.node\n → /tmp/sk-registry-GNvDTe/node_modules/i2c-bus/build/Release/i2c.node\n → /tmp/sk-registry-GNvDTe/node_modules/i2c-bus/out/Debug/i2c.node\n → /tmp/sk-registry-GNvDTe/node_modules/i2c-bus/Debug/i2c.node\n → /tmp/sk-registry-GNvDTe/node_modules/i2c-bus/out/Release/i2c.node\n → /tmp/sk-registry-GNvDTe/node_modules/i2c-bus/Release/i2c.node\n → /tmp/sk-registry-GNvDTe/node_modules/i2c-bus/build/default/i2c.node\n → /tmp/sk-registry-GNvDTe/node_modules/i2c-bus/compiled/26.13.1/linux/x64/i2c.node\n → /tmp/sk-registry-GNvDTe/node_modules/i2c-bus/addon-build/release/install-root/i2c.node\n → /tmp/sk-registry-GNvDTe/node_modules/i2c-bus/addon-build/debug/install-root/i2c.node\n → /tmp/sk-registry-GNvDTe/node_modules/i2c-bus/addon-build/default/install-root/i2c.node\n → /tmp/sk-registry-GNvDTe/node_modules/i2c-bus/lib/binding/node-v147-linux-x64/i2c.node",
         "activates": false,
         "activates_without_config": false,
         "detected_providers": [],
@@ -48048,10 +48144,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:49:14.459Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:45:03.868Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -48597,10 +48693,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:55:58.230Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:51:45.309Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -49216,10 +49312,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:57:12.343Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:52:50.674Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -49501,10 +49597,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:57:25.943Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:53:10.237Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activation_error": "\"path\" is not defined: undefined",
@@ -49938,10 +50034,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-25T10:38:36.566Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:54:46.763Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -51577,10 +51673,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:56:10.553Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:52:12.635Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": false,
         "load_error": "detection failed: Cannot read properties of undefined (reading 'pipedProviders')",
@@ -52483,13 +52579,13 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:57:57.128Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:53:57.564Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": false,
-        "load_error": "Cannot find module 'uuid'\nRequire stack:\n- /tmp/sk-registry-uQHcjx/node_modules/radarhub-signalk/plugin/index.js\n- /home/runner/work/signalk-plugin-registry/signalk-plugin-registry/dist/test-harness/detect-providers.js\n- /home/runner/work/signalk-plugin-registry/signalk-plugin-registry/dist/test-harness/detect-sandboxed.js",
+        "load_error": "Cannot find module 'uuid'\nRequire stack:\n- /tmp/sk-registry-tVjR1O/node_modules/radarhub-signalk/plugin/index.js\n- /home/runner/work/signalk-plugin-registry/signalk-plugin-registry/dist/test-harness/detect-providers.js\n- /home/runner/work/signalk-plugin-registry/signalk-plugin-registry/dist/test-harness/detect-sandboxed.js",
         "activates": false,
         "activates_without_config": false,
         "detected_providers": [],
@@ -53049,10 +53145,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:48:27.100Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:44:26.647Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -53346,10 +53442,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:56:39.345Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:52:38.748Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activation_error": "Cannot read properties of undefined (reading 'filter')",
@@ -54071,10 +54167,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:51:02.806Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:47:11.004Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -55926,10 +56022,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:51:26.643Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:47:44.335Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -57701,10 +57797,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:52:01.998Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:47:49.196Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -58577,10 +58673,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:54:06.862Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:50:07.861Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -58746,10 +58842,10 @@
         "test_status": "failing"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:53:11.458Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:49:36.755Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activation_error": "Invalid connect options supplied.",
@@ -59000,10 +59096,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:56:15.532Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:54:49.463Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": false,
         "install_error": "spawnSync /bin/sh ETIMEDOUT",
         "loads": false,
@@ -70090,10 +70186,10 @@
         "test_status": "not-runnable"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:54:10.760Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:50:28.532Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -70448,10 +70544,10 @@
         "test_status": "passing"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:50:11.765Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:46:25.941Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -70897,13 +70993,13 @@
         "test_status": "not-runnable"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:52:19.641Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:48:36.334Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": false,
-        "load_error": "Could not locate the bindings file. Tried:\n → /tmp/sk-registry-Yfi5FX/node_modules/i2c-bus/build/i2c.node\n → /tmp/sk-registry-Yfi5FX/node_modules/i2c-bus/build/Debug/i2c.node\n → /tmp/sk-registry-Yfi5FX/node_modules/i2c-bus/build/Release/i2c.node\n → /tmp/sk-registry-Yfi5FX/node_modules/i2c-bus/out/Debug/i2c.node\n → /tmp/sk-registry-Yfi5FX/node_modules/i2c-bus/Debug/i2c.node\n → /tmp/sk-registry-Yfi5FX/node_modules/i2c-bus/out/Release/i2c.node\n → /tmp/sk-registry-Yfi5FX/node_modules/i2c-bus/Release/i2c.node\n → /tmp/sk-registry-Yfi5FX/node_modules/i2c-bus/build/default/i2c.node\n → /tmp/sk-registry-Yfi5FX/node_modules/i2c-bus/compiled/26.13.1/linux/x64/i2c.node\n → /tmp/sk-registry-Yfi5FX/node_modules/i2c-bus/addon-build/release/install-root/i2c.node\n → /tmp/sk-registry-Yfi5FX/node_modules/i2c-bus/addon-build/debug/install-root/i2c.node\n → /tmp/sk-registry-Yfi5FX/node_modules/i2c-bus/addon-build/default/install-root/i2c.node\n → /tmp/sk-registry-Yfi5FX/node_modules/i2c-bus/lib/binding/node-v147-linux-x64/i2c.node",
+        "load_error": "Could not locate the bindings file. Tried:\n → /tmp/sk-registry-Xu6sa6/node_modules/i2c-bus/build/i2c.node\n → /tmp/sk-registry-Xu6sa6/node_modules/i2c-bus/build/Debug/i2c.node\n → /tmp/sk-registry-Xu6sa6/node_modules/i2c-bus/build/Release/i2c.node\n → /tmp/sk-registry-Xu6sa6/node_modules/i2c-bus/out/Debug/i2c.node\n → /tmp/sk-registry-Xu6sa6/node_modules/i2c-bus/Debug/i2c.node\n → /tmp/sk-registry-Xu6sa6/node_modules/i2c-bus/out/Release/i2c.node\n → /tmp/sk-registry-Xu6sa6/node_modules/i2c-bus/Release/i2c.node\n → /tmp/sk-registry-Xu6sa6/node_modules/i2c-bus/build/default/i2c.node\n → /tmp/sk-registry-Xu6sa6/node_modules/i2c-bus/compiled/26.13.1/linux/x64/i2c.node\n → /tmp/sk-registry-Xu6sa6/node_modules/i2c-bus/addon-build/release/install-root/i2c.node\n → /tmp/sk-registry-Xu6sa6/node_modules/i2c-bus/addon-build/debug/install-root/i2c.node\n → /tmp/sk-registry-Xu6sa6/node_modules/i2c-bus/addon-build/default/install-root/i2c.node\n → /tmp/sk-registry-Xu6sa6/node_modules/i2c-bus/lib/binding/node-v147-linux-x64/i2c.node",
         "activates": false,
         "activates_without_config": false,
         "detected_providers": [],
@@ -71229,10 +71325,10 @@
         "test_status": "not-runnable"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:55:02.659Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:51:22.775Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -72247,10 +72343,10 @@
         "test_status": "passing"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:52:16.603Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:48:18.568Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -75751,10 +75847,10 @@
         "test_status": "passing"
       },
       "server@stable-node26": {
-        "tested": "2026-11-25T10:36:43.033Z",
-        "triggered_by": "plugin_version_change",
+        "tested": "2026-11-30T10:53:58.536Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -78058,10 +78154,10 @@
         "test_status": "passing"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:55:02.082Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:51:17.216Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -82751,10 +82847,10 @@
         "test_status": "passing"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:53:03.106Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:48:57.288Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -83708,10 +83804,10 @@
         "test_status": "none"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:48:26.197Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:44:29.047Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -88381,10 +88477,10 @@
         "test_status": "passing"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:53:19.452Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:49:55.679Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -95251,10 +95347,10 @@
         "test_status": "passing"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:49:29.951Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:45:27.562Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -96631,10 +96727,10 @@
     },
     "0.10.2": {
       "server@stable-node26": {
-        "tested": "2026-11-24T11:46:33.175Z",
-        "triggered_by": "plugin_version_change",
+        "tested": "2026-11-30T10:44:28.723Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -97622,10 +97718,10 @@
         "test_status": "passing"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:55:42.152Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:51:53.999Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -98357,10 +98453,10 @@
         "test_status": "passing"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:51:40.583Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:49:03.082Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -100427,10 +100523,10 @@
     },
     "0.3.0": {
       "server@stable-node26": {
-        "tested": "2026-11-24T11:46:10.189Z",
-        "triggered_by": "plugin_version_change",
+        "tested": "2026-11-30T10:43:39.700Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -100973,10 +101069,10 @@
         "test_status": "passing"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:57:46.515Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:53:27.490Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -101919,10 +102015,10 @@
     },
     "0.5.0": {
       "server@stable-node26": {
-        "tested": "2026-11-24T11:46:39.701Z",
-        "triggered_by": "plugin_version_change",
+        "tested": "2026-11-30T10:44:12.063Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -110982,10 +111078,10 @@
         "test_status": "passing"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:52:15.496Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:48:14.630Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -117741,10 +117837,10 @@
         "test_status": "not-runnable"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:56:14.408Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:52:19.577Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -118961,10 +119057,10 @@
         "test_status": "passing"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:47:38.679Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:44:00.584Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -119277,10 +119373,10 @@
         "test_status": "passing"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:50:26.163Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:46:38.139Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -119439,10 +119535,10 @@
         "test_status": "passing"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:54:58.928Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:51:09.648Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -119765,10 +119861,10 @@
         "test_status": "passing"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:53:16.731Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:50:43.090Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -121667,6 +121763,96 @@
         "source_test_ref": {
           "kind": "tag",
           "commit": "a7c47b574c79a596655f2ced3114e0fe2cef4cd1"
+        },
+        "has_install_scripts": false,
+        "has_changelog": true,
+        "has_screenshots": false,
+        "held_back_core_deps": [],
+        "legacy_deps": [],
+        "bundled_plugins": [],
+        "plotter_extension": {
+          "registered": false,
+          "keyword": false,
+          "problems": []
+        },
+        "audit_critical": 0,
+        "audit_high": 0,
+        "audit_moderate": 0,
+        "composite": 95,
+        "badges": [
+          "compatible",
+          "loads",
+          "activates",
+          "tested",
+          "npm-audit-ok",
+          "has-changelog"
+        ],
+        "test_status": "passing"
+      }
+    },
+    "1.2.0": {
+      "server@stable": {
+        "tested": "2026-11-30T10:43:01.653Z",
+        "triggered_by": "plugin_version_change",
+        "node_version": "24",
+        "server_version": "2.38.0",
+        "installs": true,
+        "loads": true,
+        "activates": true,
+        "activates_without_config": true,
+        "detected_providers": [],
+        "unstubbed_accesses": [],
+        "has_schema": true,
+        "has_own_tests": true,
+        "own_tests_pass": true,
+        "tests_runnable": true,
+        "source_test_ref": {
+          "kind": "tag",
+          "commit": "9f4e6afb208d410350189716ae09be087401b724"
+        },
+        "has_install_scripts": false,
+        "has_changelog": true,
+        "has_screenshots": false,
+        "held_back_core_deps": [],
+        "legacy_deps": [],
+        "bundled_plugins": [],
+        "plotter_extension": {
+          "registered": false,
+          "keyword": false,
+          "problems": []
+        },
+        "audit_critical": 0,
+        "audit_high": 0,
+        "audit_moderate": 0,
+        "composite": 95,
+        "badges": [
+          "compatible",
+          "loads",
+          "activates",
+          "tested",
+          "npm-audit-ok",
+          "has-changelog"
+        ],
+        "test_status": "passing"
+      },
+      "server@stable-node26": {
+        "tested": "2026-11-30T10:42:50.913Z",
+        "triggered_by": "plugin_version_change",
+        "node_version": "26",
+        "server_version": "2.38.0",
+        "installs": true,
+        "loads": true,
+        "activates": true,
+        "activates_without_config": true,
+        "detected_providers": [],
+        "unstubbed_accesses": [],
+        "has_schema": true,
+        "has_own_tests": true,
+        "own_tests_pass": true,
+        "tests_runnable": true,
+        "source_test_ref": {
+          "kind": "tag",
+          "commit": "9f4e6afb208d410350189716ae09be087401b724"
         },
         "has_install_scripts": false,
         "has_changelog": true,
@@ -123708,10 +123894,10 @@
         "test_status": "passing"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:55:06.743Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:51:37.853Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -123799,10 +123985,10 @@
         "test_status": "passing"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T11:48:30.849Z",
-        "triggered_by": "node_added",
+        "tested": "2026-11-30T10:44:44.678Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -144355,6 +144541,100 @@
         ],
         "test_status": "passing"
       }
+    },
+    "0.2.3": {
+      "server@stable": {
+        "tested": "2026-11-30T10:42:52.497Z",
+        "triggered_by": "plugin_version_change",
+        "node_version": "24",
+        "server_version": "2.38.0",
+        "installs": true,
+        "loads": true,
+        "activates": true,
+        "activates_without_config": true,
+        "detected_providers": [],
+        "unstubbed_accesses": [
+          "post",
+          "use",
+          "_router",
+          "get"
+        ],
+        "has_schema": true,
+        "has_own_tests": true,
+        "own_tests_pass": true,
+        "tests_runnable": true,
+        "has_install_scripts": false,
+        "has_changelog": true,
+        "has_screenshots": true,
+        "held_back_core_deps": [],
+        "legacy_deps": [],
+        "bundled_plugins": [],
+        "plotter_extension": {
+          "registered": false,
+          "keyword": false,
+          "problems": []
+        },
+        "audit_critical": 0,
+        "audit_high": 0,
+        "audit_moderate": 0,
+        "composite": 100,
+        "badges": [
+          "compatible",
+          "loads",
+          "activates",
+          "tested",
+          "npm-audit-ok",
+          "has-changelog",
+          "has-screenshots"
+        ],
+        "test_status": "passing"
+      },
+      "server@stable-node26": {
+        "tested": "2026-11-30T10:42:37.442Z",
+        "triggered_by": "plugin_version_change",
+        "node_version": "26",
+        "server_version": "2.38.0",
+        "installs": true,
+        "loads": true,
+        "activates": true,
+        "activates_without_config": true,
+        "detected_providers": [],
+        "unstubbed_accesses": [
+          "post",
+          "use",
+          "_router",
+          "get"
+        ],
+        "has_schema": true,
+        "has_own_tests": true,
+        "own_tests_pass": true,
+        "tests_runnable": true,
+        "has_install_scripts": false,
+        "has_changelog": true,
+        "has_screenshots": true,
+        "held_back_core_deps": [],
+        "legacy_deps": [],
+        "bundled_plugins": [],
+        "plotter_extension": {
+          "registered": false,
+          "keyword": false,
+          "problems": []
+        },
+        "audit_critical": 0,
+        "audit_high": 0,
+        "audit_moderate": 0,
+        "composite": 100,
+        "badges": [
+          "compatible",
+          "loads",
+          "activates",
+          "tested",
+          "npm-audit-ok",
+          "has-changelog",
+          "has-screenshots"
+        ],
+        "test_status": "passing"
+      }
     }
   },
   "signalk-route-weather": {
@@ -145219,10 +145499,10 @@
         "test_status": "passing"
       },
       "server@stable-node26": {
-        "tested": "2026-11-24T09:36:47.857Z",
-        "triggered_by": "manual",
+        "tested": "2026-11-30T10:42:58.803Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -145274,10 +145554,10 @@
   "signalk-marlec-plugin": {
     "0.1.0": {
       "server@stable-node26": {
-        "tested": "2026-11-24T11:46:40.307Z",
-        "triggered_by": "plugin_version_change",
+        "tested": "2026-11-30T10:43:42.082Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -145400,10 +145680,10 @@
         "test_status": "passing"
       },
       "server@stable-node26": {
-        "tested": "2026-11-25T10:37:20.401Z",
-        "triggered_by": "plugin_version_change",
+        "tested": "2026-11-30T10:53:54.335Z",
+        "triggered_by": "server_version_change",
         "node_version": "26",
-        "server_version": "2.37.0",
+        "server_version": "2.38.0",
         "installs": true,
         "loads": true,
         "activates": true,
