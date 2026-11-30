@@ -10,6 +10,7 @@ export const CORE_PACKAGES: readonly string[] = [
   "@canboat/ts-pgns",
   "@signalk/n2k-signalk",
   "@signalk/nmea0183-signalk",
+  "@signalk/path-metadata",
   "@signalk/streams",
 ];
 
