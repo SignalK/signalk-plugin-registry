@@ -76,6 +76,7 @@ function main() {
     has_changelog: resultData.hasChangelog,
     has_screenshots: resultData.hasScreenshots,
     held_back_core_deps: resultData.heldBackCoreDeps,
+    older_major_core_deps: resultData.olderMajorCoreDeps,
     legacy_deps: resultData.legacyDeps,
     bundled_plugins: resultData.bundledPlugins,
     plotter_extension: resultData.plotterExtension,

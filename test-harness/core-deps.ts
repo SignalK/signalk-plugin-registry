@@ -46,16 +46,40 @@ export function findHeldBackCoreDeps(
   declared: Array<{ pkg: string; range: string }>,
   latestVersions: Record<string, string>,
 ): HeldBackCoreDep[] {
-  const held = new Map<string, HeldBackCoreDep>();
+  return findCoreDeps(declared, latestVersions, isHeldBack);
+}
+
+// A range that admits nothing of the latest release's major keeps users on an
+// older major until the plugin itself is released for the new one. Reported,
+// not penalized: the plugin may not support the new major yet.
+function isOnOlderMajor(range: string, latest: string): boolean {
+  if (!isRegistryRange(range)) return false;
+  if (semver.validRange(range) === null) return false;
+  return !semver.intersects(range, `>=${semver.major(latest)}.0.0`);
+}
+
+export function findOlderMajorCoreDeps(
+  declared: Array<{ pkg: string; range: string }>,
+  latestVersions: Record<string, string>,
+): HeldBackCoreDep[] {
+  return findCoreDeps(declared, latestVersions, isOnOlderMajor);
+}
+
+function findCoreDeps(
+  declared: Array<{ pkg: string; range: string }>,
+  latestVersions: Record<string, string>,
+  matches: (range: string, latest: string) => boolean,
+): HeldBackCoreDep[] {
+  const found = new Map<string, HeldBackCoreDep>();
   for (const { pkg, range } of declared) {
-    if (held.has(pkg)) continue;
+    if (found.has(pkg)) continue;
     const latest = latestVersions[pkg];
     if (!latest || !semver.valid(latest)) continue;
-    if (isHeldBack(range, latest)) {
-      held.set(pkg, { pkg, declared: range, latest });
+    if (matches(range, latest)) {
+      found.set(pkg, { pkg, declared: range, latest });
     }
   }
-  return [...held.values()];
+  return [...found.values()];
 }
 
 const latestCache = new Map<string, string>();
