@@ -20,6 +20,7 @@ function fullMarks(): TestResults {
     hasChangelog: true,
     hasScreenshots: true,
     heldBackCoreDeps: [],
+    olderMajorCoreDeps: [],
     legacyDeps: [],
     bundledPlugins: [],
     plotterExtension: { registered: false, keyword: false, problems: [] },
@@ -40,6 +41,16 @@ test("held-back core dep costs 80 and adds the badge", () => {
   const { composite, badges } = computeScore(results);
   assert.equal(composite, 20);
   assert.ok(badges.includes("holds-back-core-deps"));
+});
+
+test("older core major adds an informational badge only", () => {
+  const results = fullMarks();
+  results.olderMajorCoreDeps = [
+    { pkg: "@canboat/ts-pgns", declared: "^1.11.9", latest: "5.0.0" },
+  ];
+  const { composite, badges } = computeScore(results);
+  assert.equal(composite, 100);
+  assert.ok(badges.includes("older-core-major"));
 });
 
 test("penalty is flat, not per package", () => {

@@ -16,6 +16,7 @@ import {
   HeldBackCoreDep,
   fetchLatestVersions,
   findHeldBackCoreDeps,
+  findOlderMajorCoreDeps,
 } from "./core-deps";
 import { LegacyDep, checkLegacyDeps } from "./legacy-deps";
 import {
@@ -100,6 +101,7 @@ interface RunResult {
   hasChangelog: boolean;
   hasScreenshots: boolean;
   heldBackCoreDeps: HeldBackCoreDep[];
+  olderMajorCoreDeps: HeldBackCoreDep[];
   legacyDeps: LegacyDep[];
   bundledPlugins: BundledPlugin[];
   plotterExtension: PlotterExtensionReport;
@@ -549,9 +551,11 @@ function hasScreenshots(pluginDir: string): boolean {
 // Pure metadata check — reads the installed plugin's declared ranges and asks
 // the npm registry for each core package's latest. Runs no plugin code, so no
 // sandboxCmd(). A failed lookup or read yields [] (indeterminate, no penalty).
-async function checkHeldBackCoreDeps(
-  pluginDir: string,
-): Promise<HeldBackCoreDep[]> {
+async function checkCoreDeps(pluginDir: string): Promise<{
+  heldBack: HeldBackCoreDep[];
+  olderMajor: HeldBackCoreDep[];
+}> {
+  const none = { heldBack: [], olderMajor: [] };
   try {
     const pkg = JSON.parse(
       fs.readFileSync(path.join(pluginDir, "package.json"), "utf-8"),
@@ -564,11 +568,14 @@ async function checkHeldBackCoreDeps(
         }
       }
     }
-    if (declared.length === 0) return [];
+    if (declared.length === 0) return none;
     const latest = await fetchLatestVersions(declared.map((d) => d.pkg));
-    return findHeldBackCoreDeps(declared, latest);
+    return {
+      heldBack: findHeldBackCoreDeps(declared, latest),
+      olderMajor: findOlderMajorCoreDeps(declared, latest),
+    };
   } catch {
-    return [];
+    return none;
   }
 }
 
@@ -972,6 +979,7 @@ export async function runPluginTest(
       hasChangelog: false,
       hasScreenshots: false,
       heldBackCoreDeps: [],
+      olderMajorCoreDeps: [],
       legacyDeps: [],
       bundledPlugins: [],
       plotterExtension: NOT_A_PLOTTER_EXTENSION,
@@ -1007,6 +1015,7 @@ export async function runPluginTest(
       hasChangelog: false,
       hasScreenshots: false,
       heldBackCoreDeps: [],
+      olderMajorCoreDeps: [],
       legacyDeps: [],
       bundledPlugins: [],
       plotterExtension: NOT_A_PLOTTER_EXTENSION,
@@ -1050,7 +1059,7 @@ export async function runPluginTest(
   const changelog = await hasChangelog(pluginDir, pluginVersion);
 
   console.error(`[runner] Checking core dependency ranges...`);
-  const heldBack = await checkHeldBackCoreDeps(pluginDir);
+  const coreDeps = await checkCoreDeps(pluginDir);
 
   console.error(`[runner] Checking legacy runtime deps (baconjs, React)...`);
   const legacy = checkLegacyDeps(pluginDir);
@@ -1079,7 +1088,8 @@ export async function runPluginTest(
     hasInstallScripts: install.hasInstallScripts,
     hasChangelog: changelog,
     hasScreenshots: shots,
-    heldBackCoreDeps: heldBack,
+    heldBackCoreDeps: coreDeps.heldBack,
+    olderMajorCoreDeps: coreDeps.olderMajor,
     legacyDeps: legacy,
     bundledPlugins: bundled,
     plotterExtension,
@@ -1102,7 +1112,8 @@ export async function runPluginTest(
     hasInstallScripts: install.hasInstallScripts,
     hasChangelog: changelog,
     hasScreenshots: shots,
-    heldBackCoreDeps: heldBack,
+    heldBackCoreDeps: coreDeps.heldBack,
+    olderMajorCoreDeps: coreDeps.olderMajor,
     legacyDeps: legacy,
     bundledPlugins: bundled,
     plotterExtension,

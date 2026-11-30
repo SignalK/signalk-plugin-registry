@@ -22,6 +22,7 @@ export interface TestResults {
   hasChangelog: boolean;
   hasScreenshots: boolean;
   heldBackCoreDeps: HeldBackCoreDep[];
+  olderMajorCoreDeps: HeldBackCoreDep[];
   legacyDeps: LegacyDep[];
   bundledPlugins: BundledPlugin[];
   plotterExtension: PlotterExtensionReport;
@@ -42,6 +43,7 @@ export type Badge =
   | "has-changelog"
   | "has-screenshots"
   | "holds-back-core-deps"
+  | "older-core-major"
   | "legacy-baconjs"
   | "legacy-react"
   | "bundles-plugins"
@@ -154,6 +156,11 @@ export function computeScore(r: TestResults): {
     badges.push("holds-back-core-deps");
   }
 
+  // Core dep on an older major: informational badge only, no score impact.
+  if (r.olderMajorCoreDeps.length > 0) {
+    badges.push("older-core-major");
+  }
+
   // Legacy runtime deps: -15 per library, for baconjs <3 in dependencies/
   // peerDependencies and for an embedded webapp built against React <19.
   // Both only work today through server compatibility shims that are slated
@@ -218,6 +225,7 @@ if (require.main === module) {
     hasChangelog: get("--has-changelog") === "true",
     hasScreenshots: get("--has-screenshots") === "true",
     heldBackCoreDeps: JSON.parse(get("--held-back-core-deps") || "[]"),
+    olderMajorCoreDeps: JSON.parse(get("--older-major-core-deps") || "[]"),
     legacyDeps: JSON.parse(get("--legacy-deps") || "[]"),
     bundledPlugins: JSON.parse(get("--bundled-plugins") || "[]"),
     plotterExtension: JSON.parse(

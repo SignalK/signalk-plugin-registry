@@ -713,6 +713,7 @@ interface SlotResult {
   has_changelog?: boolean
   has_screenshots?: boolean
   held_back_core_deps?: Array<{ pkg: string; declared: string; latest: string }>
+  older_major_core_deps?: Array<{ pkg: string; declared: string; latest: string }>
   legacy_deps?: Array<{ pkg: string; found: string; required: string }>
   bundled_plugins?: Array<{ pkg: string; declared: string; field: string }>
   plotter_extension?: { registered: boolean; keyword: boolean; problems: string[] }
@@ -982,6 +983,7 @@ async function main() {
     'has-changelog': '#17a2b8',
     'has-screenshots': '#17a2b8',
     'holds-back-core-deps': '#fd7e14',
+    'older-core-major': '#17a2b8',
     'legacy-baconjs': '#fd7e14',
     'legacy-react': '#fd7e14',
     'bundles-plugins': '#fd7e14',
@@ -996,6 +998,8 @@ async function main() {
       'Webapp without a server plugin: the load, activate and schema tiers do not apply and count as passed, and the plugin-ci penalty does not apply',
     'holds-back-core-deps':
       'A declared dependency range pins a core Signal K package below its latest same-major release (-80)',
+    'older-core-major':
+      'A declared dependency range stays on an older major of a core Signal K package; users get the new major only with a plugin release (informational)',
     'legacy-baconjs':
       'A dependencies/peerDependencies range for baconjs cannot resolve to 3.x; the server provides baconjs 3 and only bridges older copies through a compatibility shim slated for removal (-15)',
     'legacy-react':

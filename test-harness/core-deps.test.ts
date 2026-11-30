@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import * as assert from "node:assert/strict";
-import { findHeldBackCoreDeps } from "./core-deps";
+import { findHeldBackCoreDeps, findOlderMajorCoreDeps } from "./core-deps";
 
 const LATEST = {
   "@signalk/server-api": "2.30.0",
@@ -92,4 +92,27 @@ test("multiple held-back core packages each get an entry", () => {
     LATEST,
   );
   assert.equal(result.length, 2);
+});
+
+function checkOlder(range: string, pkg = "@signalk/server-api") {
+  return findOlderMajorCoreDeps([{ pkg, range }], LATEST);
+}
+
+test("range on an older major is reported as older major", () => {
+  assert.deepEqual(checkOlder("^1.11.9"), [
+    { pkg: "@signalk/server-api", declared: "^1.11.9", latest: "2.30.0" },
+  ]);
+  assert.equal(checkOlder("1.11.x").length, 1);
+});
+
+test("range reaching the latest major is not older major", () => {
+  for (const range of ["^2.9.0", "~2.9.0", "<2.10.0", ">=1.0.0", "*"]) {
+    assert.deepEqual(checkOlder(range), [], `range: ${JSON.stringify(range)}`);
+  }
+});
+
+test("older-major check skips non-registry specs and failed lookups", () => {
+  assert.deepEqual(checkOlder("github:owner/repo"), []);
+  assert.deepEqual(checkOlder("latest"), []);
+  assert.deepEqual(checkOlder("^1.0.0", "@canboat/ts-pgns"), []);
 });
