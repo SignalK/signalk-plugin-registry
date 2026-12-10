@@ -151,10 +151,20 @@ jobs:
         with:
           persist-credentials: false
 
+      # A runner sometimes reaches an Ubuntu mirror that is mid-sync or
+      # unreachable, and apt exits 100 before any plugin code runs. Retry so
+      # one bad mirror does not drop the job's slot from the night's results.
       - name: Install firejail
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq firejail
+          for attempt in 1 2 3; do
+            if sudo apt-get update -qq -o Acquire::Retries=3 &&
+              sudo apt-get install -y -qq -o Acquire::Retries=3 firejail; then
+              exit 0
+            fi
+            [ "$attempt" -eq 3 ] && exit 1
+            echo "apt attempt $attempt failed, retrying in $((attempt * 15))s"
+            sleep $((attempt * 15))
+          done
 
       - name: Setup server
         id: server
